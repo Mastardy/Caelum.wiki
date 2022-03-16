@@ -19,6 +19,3 @@ Marlon Faria [3D Artist] - Responsible for Animal Character Design. Helps with e
 Rafael Batista [Concept Artist & Producer] - Responsible for the production of the game.
 Regina Silva [3D Artist] - Helps with 3D.
 Rui Correia [Art Lead] - Responsible for all Art.
-
-
-[^1]: Communication and Marketing
