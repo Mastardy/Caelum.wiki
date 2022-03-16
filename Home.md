@@ -21,5 +21,9 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 * Rui Correia [Art Lead] - Responsible for all Art.
 
 
+
+
+
+
 ## Footnotes
 <a id="cmfootnote">1</a>: Communication and Marketing
