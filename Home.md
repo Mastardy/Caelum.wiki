@@ -1,4 +1,3 @@
 # Caelum Wiki
-
 ## General Info
 
