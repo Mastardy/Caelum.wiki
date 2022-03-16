@@ -8,3 +8,6 @@
 
 ## Step 3 - That's it!
 * Wait until Unity ends loading the project and that's it!
+
+## Pipeline
+* The [Pipeline guide](https://github.com/GelaPT/Sky-Isles/wiki/Pipeline) has information on how to work on the project.
