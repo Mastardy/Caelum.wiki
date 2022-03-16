@@ -19,3 +19,7 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 * Rafael Batista [Concept Artist & Producer] - Responsible for the production of the game.
 * Regina Silva [3D Artist] - Helps with 3D.
 * Rui Correia [Art Lead] - Responsible for all Art.
+
+
+*** Footnotes
+<a id="cmfootnote">1</a>: Communication and Marketing
