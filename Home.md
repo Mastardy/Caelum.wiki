@@ -26,4 +26,4 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 
 
 ## Footnotes
-<a id="cmfootnote">1</a>: Communication and Marketing
+<a id="cmfootnote">[1]</a>: Communication and Marketing
