@@ -6,4 +6,5 @@
 * Clone this repository into a new folder on your computer, something like `C:/Unity Projects/Caelum/`
 * Open Unity Hub, go to Projects and select `Open` and navigate to the repo's folder and select it.
 
-## Step 3
+## Step 3 - That's it!
+* Wait until Unity ends loading
