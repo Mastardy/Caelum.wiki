@@ -11,13 +11,13 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 
 * André Monteiro [Lead Programmer & IT Manager] - Responsible for the code, the Repo and the Wiki.
 * Francisco Pinto [Lead Designer & Game Director] - Responsible for the whole Design of the Game.
-* Gabriel Batista [Tech Artist & CM<sup>1(#CMFOOTNOTE)</sup> & Narrative] - Responsible for VFX and the narrative. Helps with Audio, 3D animations and CM<sup>1(#CMFOOTNOTE)</sup>.
+* Gabriel Batista [Tech Artist & CM<sup>1(#cmfootnote)</sup> & Narrative] - Responsible for VFX and the narrative. Helps with Audio, 3D animations and CM<sup>1(#cmfootnote)</sup>.
 * Lucas Mattos [Tech Artist & 3D Artist] - Responsible for Shaders, Animations 
-* Mariana Rafael [Audio & CM<sup>1(#CMFOOTNOTE)</sup> & 3D Artist] - Responsible for Audio. Helps with modeling and CM<sup>1(#CMFOOTNOTE)</sup>.
-* Mariana Sousa [CM<sup>1(#CMFOOTNOTE)</sup> & UI & Video] - Responsible for CM<sup>1(#CMFOOTNOTE)</sup>, UI and Video.
+* Mariana Rafael [Audio & CM<sup>1(#cmfootnote)</sup> & 3D Artist] - Responsible for Audio. Helps with modeling and CM<sup>1(#cmfootnote)</sup>.
+* Mariana Sousa [CM<sup>1(#cmfootnote)</sup> & UI & Video] - Responsible for CM<sup>1(#cmfootnote)</sup>, UI and Video.
 * Marlon Faria [3D Artist] - Responsible for Animal Character Design. Helps with every aspect of 3D.
 * Rafael Batista [Concept Artist & Producer] - Responsible for the production of the game.
 * Regina Silva [3D Artist] - Helps with 3D.
 * Rui Correia [Art Lead] - Responsible for all Art.
 
-<a name="CMFOOTNOTE">1</a>: Communication and Marketing
+<a id="cmfootnote">1</a>: Communication and Marketing
