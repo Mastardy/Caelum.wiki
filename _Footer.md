@@ -1,1 +1,0 @@
-[^1]: Communication and Marketing.
