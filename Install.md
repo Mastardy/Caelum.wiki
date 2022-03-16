@@ -1,10 +1,10 @@
 ## Step 1 - Unity
 * Install [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) and [Unity 2021.1.14f](https://download.unity3d.com/download_unity/bcb93e5482d2/Windows64EditorInstaller/UnitySetup64-2021.2.14f1.exe)
-* Open Unity Hub, go to Installs and `Locate` the Editor.
+* Open **Unity Hub**, go to **Installs** and `Locate` the Editor.
 
 ## Step 2 - The Project
 * Clone this repository into a new folder on your computer, something like `C:/Unity Projects/Caelum/`
-* Open Unity Hub, go to Projects and select `Open` and navigate to the repo's folder and select it.
+* Open **Unity Hub**, go to **Projects** and select `Open` and navigate to the repo's folder and select it.
 
 ## Step 3 - That's it!
 * Wait until Unity ends loading
