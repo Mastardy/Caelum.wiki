@@ -9,6 +9,8 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 
 ## The Team
 
+[^1]: Communication and Marketing
+
 * André Monteiro [Lead Programmer & IT Manager] - Responsible for the code, the Repo and the Wiki.
 * Francisco Pinto [Lead Designer & Game Director] - Responsible for the whole Design of the Game.
 * Gabriel Batista [Tech Artist & CM[^1] & Narrative] - Responsible for VFX and the narrative. Helps with Audio, 3D animations and CM[^1].
