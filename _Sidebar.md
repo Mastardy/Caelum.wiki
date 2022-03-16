@@ -1,2 +1,2 @@
 Getting Started
-* [Install](https://github.com/GelaPT/Sky-Isles/wiki/Installation)
+* [Install](https://github.com/GelaPT/Sky-Isles/wiki/Install)
