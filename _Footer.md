@@ -1,1 +1,0 @@
-<a id="cmfootnote">1</a>: Communication and Marketing
