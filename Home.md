@@ -5,7 +5,7 @@ Caelum is a game under development by a small team. This wiki serves the purpose
 
 ## The Game
 
-Caelum is a survival game where the player has to explore beautiful flying isles to rescue his grandfather after a flying monster took it away and destroyed their whole farm.
+Caelum is a survival game where the player has to explore beautiful flying isles to rescue their grandfather after a flying monster took it away and destroyed their whole farm.
 
 ## The Team
 
