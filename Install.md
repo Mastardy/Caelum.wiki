@@ -3,7 +3,7 @@
 * Open Unity Hub, go to Installs and `Locate` the Editor.
 
 ## Step 2 - The Project
-* Clone this repository into a clear folder on your computer, my suggestion would be something like `C:/Unity Projects/Caelum/`
+* Clone this repository into a new folder on your computer, something like `C:/Unity Projects/Caelum/`
 * Open Unity Hub, go to Projects and select `Open` and navigate to the repo's folder and select it.
 
 ## Step 3
