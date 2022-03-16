@@ -20,6 +20,6 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 * Regina Silva [3D Artist] - Helps with 3D.
 * Rui Correia [Art Lead] - Responsible for all Art.
 
-Foda-se[^1]
+Foda-se[^1].
 
-[^1]: Communication and Marketing
+[^1]: Communication and Marketing.
