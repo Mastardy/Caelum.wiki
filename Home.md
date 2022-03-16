@@ -1,3 +1,24 @@
 # Caelum Wiki
 ## General Info
 
+Caelum is a game under development by a small team. This wiki serves the purpose of providing useful information about its implementation, either through tutorials or definitions.
+
+## The Game
+
+Caelum is a survival game where the player has to explore beautiful flying isles to rescue his grandfather after a flying monster took it away and destroyed their whole farm.
+
+## The Team
+
+André Monteiro [Lead Programmer & IT Manager] - Responsible for the code, the Repo and the Wiki.
+Francisco Pinto [Lead Designer & Game Director] - Responsible for the whole Design of the Game.
+Gabriel Batista [Tech Artist & CM[^1] & Narrative] - Responsible for VFX and the narrative. Helps with Audio, 3D animations and CM[^1].
+Lucas Mattos [Tech Artist & 3D Artist] - Responsible for Shaders, Animations 
+Mariana Rafael [Audio & CM[^1] & 3D Artist] - Responsible for Audio. Helps with modeling and CM.
+Mariana Sousa [CM[^1] & UI & Video] - Responsible for CM[^1], UI and Video.
+Marlon Faria [3D Artist] - Responsible for Animal Character Design. Helps with every aspect of 3D.
+Rafael Batista [Concept Artist & Producer] - Responsible for the production of the game.
+Regina Silva [3D Artist] - Helps with 3D.
+Rui Correia [Art Lead] - Responsible for all Art.
+
+
+[^1]: Communication and Marketing
