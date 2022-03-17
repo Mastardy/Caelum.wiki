@@ -1,0 +1,1 @@
+The coding guideline will help you quickly understand the functionality and design of the whole project.
