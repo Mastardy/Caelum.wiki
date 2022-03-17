@@ -9,3 +9,8 @@ Getting Started
 
 * [Console Commands](https://github.com/GelaPT/Sky-Isles/wiki/ConsoleCommands)
 </details>
+
+<details>
+<summary><b>References</b></summary>
+
+</details>
