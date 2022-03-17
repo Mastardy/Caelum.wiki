@@ -14,7 +14,7 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 * Gabriel Batista [Tech Artist & CM<sup>[[2]](#cmfootnote)</sup> & Narrative] - Responsible for VFX and the narrative. Helps with Audio, 3D animations and CM<sup>[[2]](#cmfootnote)</sup>.
 * Lucas Mattos [Tech Artist & 3D Artist] - Responsible for Shaders, Animations 
 * Mariana Rafael [Audio & CM<sup>[[2]](#cmfootnote)</sup> & 3D Artist] - Responsible for Audio. Helps with modeling and CM<sup>[[2]](#cmfootnote)</sup>.
-* Mariana Sousa [CM<sup>[[2]](#cmfootnote)</sup> & UI & Video] - Responsible for CM<sup>[[2]](#cmfootnote)</sup>, UI and Video.
+* Mariana Sousa [CM<sup>[[2]](#cmfootnote)</sup> & UI/UX Designer & Video] - Responsible for CM<sup>[[2]](#cmfootnote)</sup>, UI/UX Design and Video.
 * Marlon Faria [3D Artist] - Responsible for Animal Character Design. Helps with every aspect of 3D.
 * Rafael Batista [Concept Artist & Producer] - Responsible for the production of the game.
 * Regina Silva [3D Artist] - Helps with 3D.
