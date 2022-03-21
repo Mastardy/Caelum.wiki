@@ -12,13 +12,15 @@ Let's say that we want to make a simple command that sends a "Hello World!" to U
 private void Awake()
 {
 ...
+    // Make an Action to be associated with the command
     Action HelloWorldCommand = () => Debug.Log("Hello World!");
 
+    // Make the command itself
     var basicCommand = new DebugCommand(name = "Hello World", 
                                         description = "Sends a \"Hello World!\" to Unity Editor Console.", 
                                         format = "helloworld", 
                                         command = HelloWorldCommand)
-
+    // Add the command to the list
     commandList.Add(basicCommand);
 ...
 }
@@ -34,7 +36,19 @@ You can add arguments to your commands by passing them through the `delegate`. H
 private void Awake()
 {
 ...
-    Action<string[]> SayCommand = (args) => Debug.Log(args);
+    Action<string[]> SayCommand = (args) => 
+    {
+        if(args.Length <= 1) return;
+
+        string message = args[1];
+
+        for (int i = 2; i < args.Length; i++)
+        {
+            message += " " + args[i];
+        }
+
+        Debug.Log(message);
+    }
 
     var sayCommand = new DebugCommand<string[]>(name = "Say", 
                                                 description = "Sends the arguments as a message in the Unity Editor Console.", 
