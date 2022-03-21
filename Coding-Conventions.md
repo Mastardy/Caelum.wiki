@@ -53,3 +53,30 @@ if((value1 > value2) && (value1 > value3))
     // Block of code to execute if the condition is true
 }
 ```
+
+## Commenting Conventions
+
+* Place the comment on a separate line, not at the end of a line of code!
+* Begin comment text with an uppercase letter.
+* Insert one space between the comment delimiter (//) and the comment text, as shown in the following example:
+```cs
+// This is a comment
+// This is another comment
+// You can also
+// break the lines like this
+// if you want!
+```
+* Don't create formatted bl9ocks of asterisks around comments.
+* Ensure all public members have the necessary XML comments providing appropriate descriptions about their behaviour. Use `<summary>`:
+```cs
+/// <summary>
+/// This method prints a message in the middle of the screen!
+/// </summary>
+/// <param name="message">The message</param>
+/// <param name="color">Message color</param>
+/// <param name="bold">Is the message text in bold?</param>
+public void PrintMessage(string message, Color color, bool bold)
+{
+// Implementation
+}
+```
