@@ -80,3 +80,28 @@ public void PrintMessage(string message, Color color, bool bold)
     // Implementation
 }
 ```
+
+## Language Guidelines
+
+This section describes practices related to C# language.
+
+### String Data Type
+
+* Always use string interpolation to concatenate strings, as shown in the following code snippet:
+```
+private string output = $"{name} is {age} year{(age == 1 ? "" : "s")} old.";
+```
+
+### Implicitly typed local variables
+
+* Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
+```cs
+var name = "Gil Vicente";
+var age = 21;
+var obj = new Object();
+```
+* Don't use `var` when the type is not apparent from the right side of the assignment. Don't assume the type is clear from a method name. A variable type is considered clear if it's a `new` operator or an explicit cast.
+```cs
+int amount = MyClass.GetAmount();
+MyObject myObject = MyClass.CurrentCache();
+```
