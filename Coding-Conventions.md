@@ -137,3 +137,17 @@ Are the same as their former
 ```cs
 MyClass myObject = new MyClass();
 ```
+
+Use object initializers to simplify object creation.
+```cs
+var myObject = new MyClass { Name = "Gil Vicente", NIF = 128258258,
+    Location = "Porto", Age = 21 };
+```
+Don't do it like this.
+```
+var myObject = new MyClass();
+myObject.Name = "Gil Vicente";
+myObject.NIF = 128258258;
+myObject.Location = "Porto";
+myObject.Age = 21;
+```
