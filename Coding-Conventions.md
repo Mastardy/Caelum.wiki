@@ -126,7 +126,7 @@ vowels[1] = "e";
 
 ## `new` operator
 
-Use one of the concise forms of object instantiation, as shown in the following declarations.
+* Use one of the concise forms of object instantiation, as shown in the following declarations.
 ```cs
 var myObject = new MyClass();
 ```
@@ -138,7 +138,7 @@ Are the same as their former
 MyClass myObject = new MyClass();
 ```
 
-Use object initializers to simplify object creation.
+* Use object initializers to simplify object creation.
 ```cs
 var myObject = new MyClass { Name = "Gil Vicente", NIF = 128258258,
     Location = "Porto", Age = 21 };
