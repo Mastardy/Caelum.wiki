@@ -105,3 +105,31 @@ var obj = new Object();
 int amount = MyClass.GetAmount();
 MyObject myObject = MyClass.CurrentCache();
 ```
+
+### Arrays
+
+Use concise syntax when you initialize arrays on the declaration line. In the following example, note that you can't use `var` instead of `string[]`.
+```cs
+string[] vowels = { "a", "e", "i", "o", "u" };
+```
+If you use explicit instantiation, you can use `var`.
+```cs
+var vowels = new string[] { "a", "e", "i", "o", "u" };
+```
+If you specify an array size, you have to initialize the elements one at a time.
+```cs
+var vowels = new string[5];
+vowels[0] = "a";
+vowels[1] = "e";
+// And so on.
+```
+
+### `new` operator
+
+* Use one of the concise forms of object instantiation, as shown in the following declarations.
+```cs
+var myObject = new MyClass();
+```
+```cs
+MyClass myObject = new();
+```
