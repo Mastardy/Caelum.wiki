@@ -1,12 +1,12 @@
 The coding convention helps create a consistent look for the code. Readers will understand the code more quickly and it facilitates copying, changing and maintaining the code.
 
-## Naming Conventions
+# Naming Conventions
 
 In this project, we use several naming conventions.
 
 > Be aware that `protected` elements are treated the same way as `public` elements
 
-### Pascal Case
+## Pascal Case
 
 Always use pascal casing ("PascalCasing") when naming `classes`, `structs`, `properties` and `methods`.
 
@@ -20,7 +20,7 @@ public int MyInteger { get; set; }
 private void MyMethod() { }
 ```
 
-### Camel Case
+## Camel Case
 
 Always use camel casing ("camelCasing") when naming `private fields` and `method parameters`.
 
@@ -33,7 +33,7 @@ public class MyClass
 }
 ```
 
-## Layout Conventions
+# Layout Conventions
 
 A good layout uses formatting to emphasize the structure of your code and makes the code easier to read.
 
@@ -54,7 +54,7 @@ if((value1 > value2) && (value1 > value3))
 }
 ```
 
-## Commenting Conventions
+# Commenting Conventions
 
 * Place the comment on a separate line, not at the end of a line of code.
 * Begin comment text with an uppercase letter.
@@ -81,18 +81,18 @@ public void PrintMessage(string message, Color color, bool bold)
 }
 ```
 
-## Language Guidelines
+# Language Guidelines
 
 This section describes practices related to C# language.
 
-### String Data Type
+## String Data Type
 
 * Always use string interpolation to concatenate strings, as shown in the following code snippet:
 ```
 private string output = $"{name} is {age} year{(age == 1 ? "" : "s")} old.";
 ```
 
-### Implicitly typed local variables
+## Implicitly typed local variables
 
 * Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
 ```cs
@@ -106,7 +106,7 @@ int amount = MyClass.GetAmount();
 MyObject myObject = MyClass.CurrentCache();
 ```
 
-### Arrays
+## Arrays
 
 Use concise syntax when you initialize arrays on the declaration line. In the following example, note that you can't use `var` instead of `string[]`.
 ```cs
@@ -124,7 +124,7 @@ vowels[1] = "e";
 // And so on.
 ```
 
-### `new` operator
+## `new` operator
 
 * Use one of the concise forms of object instantiation, as shown in the following declarations.
 ```cs
