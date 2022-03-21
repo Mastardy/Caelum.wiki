@@ -38,12 +38,6 @@ public class MyClass
 A good layout uses formatting to emphasize the structure of your code and makes the code easier to read.
 
 * Use four-character indents and save TABs as spaces.
-```cs
-public struct MyStruct
-{
-----private int myInteger;
-}
-```
 * Write only one statement per line.
 * Write only one declaration per line.
 * Continuation lines should be indented one time only.
