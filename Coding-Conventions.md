@@ -4,16 +4,19 @@ The coding convention helps create a consistent look for the code. Readers will 
 
 In this project, we use several naming conventions.
 
-(`protected` elements are treated the same way as `public` elements)
+> Be aware that `protected` elements are treated the same way as `public` elements
 
 ### Pascal Case
 
-Use pascal casing ("PascalCasing") when naming `classes`, `structs` and `properties`.
+Always use pascal casing ("PascalCasing") when naming `classes`, `structs`, `properties` and `methods`.
 
-```csharp
+```cs
 public class MyClass { }
 
 public struct MyStruct { }
 
 public bool MyBoolean { get; set; }
+
+private void MyMethod() { }
 ```
+
