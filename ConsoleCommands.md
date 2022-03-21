@@ -36,6 +36,7 @@ You can add arguments to your commands by passing them through the `delegate`. H
 private void Awake()
 {
 ...
+    // This Action takes the arguments and creates a message to send on the Console.
     Action<string[]> SayCommand = (args) => 
     {
         if(args.Length <= 1) return;
@@ -50,11 +51,12 @@ private void Awake()
         Debug.Log(message);
     }
 
+    // Make the command itself
     var sayCommand = new DebugCommand<string[]>(name = "Say", 
                                                 description = "Sends the arguments as a message in the Unity Editor Console.", 
                                                 format = "say", 
                                                 command = SayCommand)
-
+    // Add the command to the list
     commandList.Add(sayCommand);
 ...
 }
