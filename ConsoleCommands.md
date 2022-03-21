@@ -10,6 +10,7 @@ Let's say that we want to make a simple command that sends an "Hello World!" to 
 
 ```csharp
 private void Awake()
+{
 ...
     Action HelloWorldCommand = () => Debug.Log("Hello World!");
 
@@ -20,6 +21,7 @@ private void Awake()
 
     commandList.Add(basicCommand);
 ...
+}
 ```
 
 ## Command with Arguments
