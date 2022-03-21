@@ -46,7 +46,7 @@ var myObject = new MyClass(0,
     40.0f,
     "text");
 ```
-* Use parentheses to make clauses in an expression apparent, as shown in the following code:
+* Use parentheses to make clauses in an expression apparent.
 ```cs
 if((value1 > value2) && (value1 > value3))
 {
@@ -56,9 +56,9 @@ if((value1 > value2) && (value1 > value3))
 
 ## Commenting Conventions
 
-* Place the comment on a separate line, not at the end of a line of code!
+* Place the comment on a separate line, not at the end of a line of code.
 * Begin comment text with an uppercase letter.
-* Insert one space between the comment delimiter (//) and the comment text, as shown in the following example:
+* Insert one space between the comment delimiter (//) and the comment text.
 ```cs
 // This is a comment
 // This is another comment
