@@ -77,6 +77,6 @@ if((value1 > value2) && (value1 > value3))
 /// <param name="bold">Is the message text in bold?</param>
 public void PrintMessage(string message, Color color, bool bold)
 {
-// Implementation
+    // Implementation
 }
 ```
