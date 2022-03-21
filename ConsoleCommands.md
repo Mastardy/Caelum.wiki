@@ -30,7 +30,7 @@ private void Awake()
 
 You can add arguments to your commands by passing them through the `delegate`. Here's an example of how you would do it:
 
-** DebugConsole.cs **
+**DebugConsole.cs**
 
 ```csharp
 private void Awake()
@@ -39,15 +39,17 @@ private void Awake()
     // This Action takes the arguments and creates a message to send on the Console.
     Action<string[]> SayCommand = (args) => 
     {
+        // args[0] is the command itself, from  that point beyond it's all the extra arguments that come with it
         if(args.Length <= 1) return;
 
+        // Create the message from the arguments
         string message = args[1];
-
         for (int i = 2; i < args.Length; i++)
         {
             message += " " + args[i];
         }
 
+        // Lastly, send the message
         Debug.Log(message);
     }
 
