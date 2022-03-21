@@ -15,8 +15,20 @@ public class MyClass { }
 
 public struct MyStruct { }
 
-public bool MyBoolean { get; set; }
+public int MyInteger { get; set; }
 
 private void MyMethod() { }
 ```
 
+### Camel Case
+
+Always use camel casing ("camelCasing") when naming `private` fields and method parameters.
+
+```cs
+public class MyClass
+{
+    private bool myBoolean;
+
+    public void MyMethod(int myParameter) { }
+}
+```
