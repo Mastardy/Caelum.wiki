@@ -133,7 +133,7 @@ var myObject = new MyClass();
 ```cs
 MyClass myObject = new();
 ```
-    Are the same as their former
+  Are the same as their former
 ```cs
 MyClass myObject = new MyClass();
 ```
@@ -143,7 +143,7 @@ MyClass myObject = new MyClass();
 var myObject = new MyClass { Name = "Gil Vicente", NIF = 128258258,
     Location = "Porto", Age = 21 };
 ```
-    Don't do it like this.
+  Don't do it like this.
 ```
 var myObject = new MyClass();
 myObject.Name = "Gil Vicente";
