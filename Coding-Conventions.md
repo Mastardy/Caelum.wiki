@@ -133,3 +133,7 @@ var myObject = new MyClass();
 ```cs
 MyClass myObject = new();
 ```
+Are the same as their former
+```cs
+MyClass myObject = new MyClass();
+```
