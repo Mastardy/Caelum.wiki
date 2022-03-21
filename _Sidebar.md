@@ -2,7 +2,7 @@ Getting Started
 * [Home](https://github.com/GelaPT/Sky-Isles/wiki/Home)
 * [Install](https://github.com/GelaPT/Sky-Isles/wiki/Install)
 * [Pipeline](https://github.com/GelaPT/Sky-Isles/wiki/Pipeline)
-* [Code Guideline](https://github.com/GelaPT/Sky-Isles/wiki/CodeGuideline)
+* [Coding Conventions](https://github.com/GelaPT/Sky-Isles/wiki/Coding-Conventions)
 
 <details>
 <summary><b>Basic Tutorials</b></summary>
