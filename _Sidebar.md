@@ -13,5 +13,5 @@ Getting Started
 <details>
 <summary><b>References</b></summary>
 
+* [Player](https://github.com/GelaPT/Sky-Isles/wiki/Player)
 </details>
-<summary><b>Player</b></summary>
