@@ -151,3 +151,36 @@ myObject.NIF = 128258258;
 myObject.Location = "Porto";
 myObject.Age = 21;
 ```
+
+# Unity
+
+In this section, I'll talk about what convention we work within Unity.
+
+## Managers
+
+First of all, we'll be working with Managers. Managers are used for specific global roles.
+
+Here's an example of a Manager.
+```cs
+public class MyManager : Singleton<MyManager>
+{
+    public float MyFloat { get; set; }
+
+    protected override void Awake() 
+    {
+        base.Awake();
+        MyFloat = Time.time;
+    }
+}
+```
+
+And this is how you access it.
+```cs
+public void MyMethod()
+{
+    ...
+    // Print the Manager's MyFloat property
+    Debug.Log(MyManager.Instance.MyFloat);
+    ...
+}
+```
