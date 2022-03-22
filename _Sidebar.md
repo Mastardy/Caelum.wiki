@@ -11,7 +11,8 @@ Getting Started
 </details>
 
 <details>
-<summary><b>References</b></summary>
+<summary markdown="span"><b>API Documentation</b></summary>
 
 * [Player](https://github.com/GelaPT/Sky-Isles/wiki/Player)
+
 </details>
