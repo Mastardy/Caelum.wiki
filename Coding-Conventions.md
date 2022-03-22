@@ -189,6 +189,8 @@ public partial class Player
 First of all, we'll be working with Managers. Managers are used for specific global roles.
 
 Here's an example of a Manager.
+
+**MyManager.cs**
 ```cs
 public class MyManager : Singleton<MyManager>
 {
@@ -203,6 +205,8 @@ public class MyManager : Singleton<MyManager>
 ```
 
 And this is how you access it.
+
+**AnyScript.cs**
 ```cs
 public void MyMethod()
 {
