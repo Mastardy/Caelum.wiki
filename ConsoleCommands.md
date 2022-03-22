@@ -11,7 +11,7 @@ Let's say that we want to make a simple command that sends a "Hello World!" to U
 ```csharp
 private void Awake()
 {
-...
+    ...
     // Make an Action to be associated with the command
     Action HelloWorldCommand = () => Debug.Log("Hello World!");
 
@@ -22,7 +22,7 @@ private void Awake()
                                         command = HelloWorldCommand)
     // Add the command to the list
     commandList.Add(basicCommand);
-...
+    ...
 }
 ```
 
@@ -35,7 +35,7 @@ You can add arguments to your commands by passing them through the `delegate`. H
 ```csharp
 private void Awake()
 {
-...
+    ...
     // This Action takes the arguments and creates a message to send on the Console.
     Action<string[]> SayCommand = (args) => 
     {
@@ -60,6 +60,6 @@ private void Awake()
                                                 command = SayCommand)
     // Add the command to the list
     commandList.Add(sayCommand);
-...
+    ...
 }
 ```
