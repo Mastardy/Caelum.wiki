@@ -156,6 +156,34 @@ myObject.Age = 21;
 
 In this section, I'll talk about what convention we work within Unity.
 
+## Classes
+
+We like to use Partial Classes as it makes everything cleaner.
+
+**Player.cs**
+```cs
+public partial class Player : NetworkBehaviour
+{
+    private void Update()
+    {
+        ...
+        Move();
+        ...
+    }
+}
+```
+
+**Player.Movement.cs**
+```cs
+public partial class Player
+{
+    private void Move()
+    {
+        // Make the player move given the input and the physics.
+    }
+}
+```
+
 ## Managers
 
 First of all, we'll be working with Managers. Managers are used for specific global roles.
