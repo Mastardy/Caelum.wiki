@@ -186,7 +186,7 @@ public partial class Player
 
 ## Managers
 
-First of all, we'll be working with Managers. Managers are used for specific global roles.
+We like to work with Managers. Managers are used for specific global roles. They're based on the Singleton Utility class so that only one exists at a time.
 
 Here's an example of a Manager.
 
