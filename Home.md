@@ -9,12 +9,12 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 
 ## The Team
 
-* **André Monteiro [Lead Programmer & IT<sup>[[1]](#itfootnote)</sup> Manager]** - Responsible for the code, the Repo and the Wiki.
+* **André Monteiro [Lead Engineer]** - Responsible for the code, the Repo and the Wiki.
 * **Francisco Pinto [Lead Designer & Game Director]** - Responsible for the whole Design of the Game.
-* **Gabriel Batista [Tech Artist & CM<sup>[[2]](#cmfootnote)</sup> & Narrative]** - Responsible for VFX and the narrative. Helps with Audio, 3D animations and CM<sup>[[2]](#cmfootnote)</sup>.
+* **Gabriel Batista [Tech Artist & CM<sup>[[1]](#cmfootnote)</sup> & Narrative]** - Responsible for VFX and the narrative. Helps with Audio, 3D animations and CM<sup>[[1]](#cmfootnote)</sup>.
 * **Lucas Mattos [Tech Artist & 3D Artist]** - Responsible for Shaders, Animations 
-* **Mariana Rafael [Audio & CM<sup>[[2]](#cmfootnote)</sup> & 3D Artist]** - Responsible for Audio. Helps with modeling and CM<sup>[[2]](#cmfootnote)</sup>.
-* **Mariana Sousa [CM<sup>[[2]](#cmfootnote)</sup> & UI/UX Designer & Video]** - Responsible for CM<sup>[[2]](#cmfootnote)</sup>, UI/UX Design and Video.
+* **Mariana Rafael [Audio & CM<sup>[[1]](#cmfootnote)</sup> & 3D Artist]** - Responsible for Audio. Helps with modeling and CM<sup>[[1]](#cmfootnote)</sup>.
+* **Mariana Sousa [CM<sup>[[1]](#cmfootnote)</sup> & UI/UX Designer & Video]** - Responsible for CM<sup>[[1]](#cmfootnote)</sup>, UI/UX Design and Video.
 * **Marlon Faria [3D Artist]** - Responsible for Animal Character Design. Helps with every aspect of 3D.
 * **Rafael Batista [Concept Artist & Producer]** - Responsible for the production of the game.
 * **Regina Silva [3D Artist]** - Helps with 3D.
@@ -25,5 +25,4 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 // TODO
 
 ## Footnotes
-<p><a id="itfootnote">[1]</a>: Intelligence and Technology</p>
-<p><a id="cmfootnote">[2]</a>: Communication and Marketing</p>
+<p><a id="itfootnote">[1]</a>: Communication and Marketing</p>
