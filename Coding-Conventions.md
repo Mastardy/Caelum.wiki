@@ -3,6 +3,7 @@ The coding convention helps create a consistent look for the code. Readers will 
 # Naming Conventions
 
 In this project, we use several naming conventions.
+Remember to name your variables accordingly to their function or purpose.
 
 > Be aware that `protected` elements are treated the same way as `public` elements
 
