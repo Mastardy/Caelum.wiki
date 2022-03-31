@@ -26,4 +26,4 @@ public static Player GetPlayer(int index) {
 Also, don't forget to check our [Code Guideline](https://www.github.com/GelaPT/Sky-Isles/wiki/CodeGuideline)!
 
 ## Pull Request
-No one can merge into the master branch. Make a new branch and then create a Pull Request.
+No one can merge into the master branch; make a new branch, and then create a Pull Request. Once the Lead Programmer reviews the code, he'll decide if the code is ready to be merged.
