@@ -13,7 +13,8 @@ Getting Started
 <details>
 <summary markdown="span"><b>API Documentation</b></summary>
 
-* [UI](https://github.com/GelaPT/Sky-Isles/wiki/UI)
+* [MainUI](https://github.com/GelaPT/Sky-Isles/wiki/MainUI)
+* [InGameUI](https://github.com/GelaPT/Sky-Isles/wiki/InGameUI)
 * [Player](https://github.com/GelaPT/Sky-Isles/wiki/Player)
 
 </details>
