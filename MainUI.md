@@ -54,3 +54,6 @@ public partial class MainUI
     ...
 }
 ```
+
+### MainUI.Save.cs
+Additionally there's a script responsible for the saving system of the UI. It contains two methods responsible for the loading and saving of the data.
