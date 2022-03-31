@@ -3,3 +3,5 @@ The `MainUI.cs` class contains mainly all the functionality associated with the 
 ![Non-Diegetic UI Diagram](https://imgur.com/4pwt8aF.png)
 
 You can see in this diagram that the UI flow is simple to understand.
+
+Starting with the Main script **MainUI.cs**; it ensures that all the 
