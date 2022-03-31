@@ -25,7 +25,8 @@ public partial class MainUI : MonoBehaviour
         
         LoadOptions();
     }
-}```
+}
+```
 
 ### MainUI.MainMenu.cs / MainUI.OptionsMenu.cs / MainUI.Credits.cs
 These scripts are responsible for the menu's functionality; They usually contain what most buttons do and a little bit of logic.
