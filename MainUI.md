@@ -6,7 +6,7 @@ You can see in the following diagram that the UI flow is simple to understand.
 <img src="https://imgur.com/4pwt8aF.png" width=400>
 
 ## Functionality
-### MainUI.cs
+### ***MainUI.cs**
 Starting with the Main script, it ensures that all the preparations are set for the Main UI to work properly. It disables all the GameObjects that shouldn't be enabled when the game starts.
 
 ### MainUI.MainMenu.cs / MainUI.OptionsMenu.cs / MainUI.Credits.cs
