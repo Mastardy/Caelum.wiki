@@ -9,10 +9,27 @@ You can see in the following diagram that the UI flow is simple to understand.
 ### MainUI.cs
 Starting with the Main script, it ensures that all the preparations are set for the Main UI to work properly. It disables all the GameObjects that shouldn't be enabled when the game starts.
 
+```cs
+public partial class MainUI : MonoBehaviour
+{
+    [SerializeField] private GameObject optionsMenu;
+
+    private void Awake()
+    {
+        optionsPanel.SetActive(false);
+        audioPanel.SetActive(false);
+        controlsPanel.SetActive(false);
+        graphicsPanel.SetActive(false);
+        
+        optionsMenu.SetActive(false);
+        
+        LoadOptions();
+    }
+}```
+
 ### MainUI.MainMenu.cs / MainUI.OptionsMenu.cs / MainUI.Credits.cs
 These scripts are responsible for the menu's functionality; They usually contain what most buttons do and a little bit of logic.
 
-#### MainUI.OptionsMenu.Panel.cs
 More specifically, the Options Menu contains extra functionality. It has multiple scripts for different Option groups (Audio | Controls | Graphics | Options).
 
 Here's an example of one of those scripts:
