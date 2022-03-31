@@ -13,6 +13,7 @@ Getting Started
 <details>
 <summary markdown="span"><b>API Documentation</b></summary>
 
+* [UI](https://github.com/GelaPT/Sky-Isles/wiki/UI)
 * [Player](https://github.com/GelaPT/Sky-Isles/wiki/Player)
 
 </details>
