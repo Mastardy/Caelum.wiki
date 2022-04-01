@@ -24,7 +24,7 @@ Caelum is a survival game where the player has to explore beautiful flying isles
 
 ## Copyright
 
-// TODO
+[-> License](https://github.com/GelaPT/Sky-Isles/blob/main/LICENSE.md)
 
 ## Footnotes
 <p><a id="itfootnote">[1]</a>: Communication and Marketing</p>
