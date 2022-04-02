@@ -159,7 +159,7 @@ In this section, I'll talk about what convention we work within Unity.
 
 ## Variables
 
-Only make public variables if they need to, or else, make them private. Specify when ever you can, if they have to show up in the Unity Editor or not.
+Only make public variables if they need to, or else, make them private. Specify whenever you can, if they have to show up in the Unity Editor or not.
 
 **MyClass.cs**
 ```cs
@@ -232,3 +232,5 @@ public void MyMethod()
     ...
 }
 ```
+
+## Networking
