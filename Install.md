@@ -9,5 +9,8 @@
 ## Step 3 - That's it!
 * Wait until Unity ends loading the project and that's it!
 
+## Extra Step - GitKraken
+* Install [GitKraken](https://www.gitkraken.com/download/windows64) for a better experience!
+
 ## Pipeline
 * The [Pipeline guide](https://github.com/GelaPT/Sky-Isles/wiki/Pipeline) has information on how to work on the project.
