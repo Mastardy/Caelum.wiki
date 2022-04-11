@@ -1,5 +1,5 @@
 ## Step 1 - Unity
-* Get [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) and [Unity 2021.2.14f](https://download.unity3d.com/download_unity/bcb93e5482d2/Windows64EditorInstaller/UnitySetup64-2021.2.14f1.exe)
+* Get [Unity Hub](https://download.unity3d.com/download_unity/bcb93e5482d2/Windows64EditorInstaller/UnitySetup64-2021.2.14f1.exe) and [Unity 2021.2.14f](https://download.unity3d.com/download_unity/bcb93e5482d2/Windows64EditorInstaller/UnitySetup64-2021.2.14f1.exe)
 * Open Unity Hub, go to Installs, click `Locate` and find the Editor.
 
 ## Extra Step - GitKraken
