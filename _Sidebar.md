@@ -5,12 +5,6 @@ Getting Started
 * [Coding Conventions](https://github.com/GelaPT/Sky-Isles/wiki/Coding-Conventions)
 
 <details>
-<summary><b>Basic Tutorials</b></summary>
-
-* [Console Commands](https://github.com/GelaPT/Sky-Isles/wiki/ConsoleCommands)
-</details>
-
-<details>
 <summary markdown="span"><b>API Documentation</b></summary>
 
 * [MainUI](https://github.com/GelaPT/Sky-Isles/wiki/MainUI)
