@@ -7,7 +7,6 @@ Getting Started
 <details>
 <summary markdown="span"><b>API Documentation</b></summary>
 
-ㅤ
 * [Animal](https://github.com/GelaPT/Sky-Isles/wiki/Animal)
 * [MainUI](https://github.com/GelaPT/Sky-Isles/wiki/MainUI)
 * [Networking](https://github.com/GelaPT/Sky-Isles/wiki/Networking)
