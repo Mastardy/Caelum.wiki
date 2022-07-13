@@ -49,7 +49,7 @@ private void SomeFunction()
 
 You can have Network Variables that are self-managed. This is useful in cases where you want everyone to know a certain value, like a certain player's Health Value, for instance.
 
-```
+```cs
 public class ClassName : NetworkBehaviour
 {
     // You can specify in the constructor wether you want the variable to be readable by everyone or a group of people, or accessed by everyone or a group of people.
