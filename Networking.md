@@ -12,7 +12,7 @@ public void SendAMessageServerRPC(ParamType paramName)
     if(!IsServer) return;
 
     // This will print the message "Hello World!" in the Server Console.
-    Debug.Log("Hello World!);
+    Debug.Log("Hello World!");
 }
 ```
 
@@ -44,3 +44,22 @@ private void SomeFunction()
 ...
 }
 ```
+
+## Network Variables
+
+You can have Network Variables that are self-managed. This is useful in cases where you want everyone to know a certain value, like a certain player's Health Value, for instance.
+
+```
+public class ClassName : NetworkBehaviour
+{
+    // You can specify in the constructor wether you want the variable to be readable by everyone or a group of people, or accessed by everyone or a group of people.
+    public NetworkVariable<Type> variableName = new();
+
+    // You can also register a function to its OnChanged event like this
+    public void FunctionName()
+    {
+        ...
+        variableName.OnChanged.AddListener(nameof(FunctionYouWantToRegister));
+        ...
+    }
+}```
